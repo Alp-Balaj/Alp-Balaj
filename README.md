@@ -70,6 +70,6 @@ By day I'm a Software Engineer at **InterAdria**, working on Angular front ends,
 <p>
   You can also find me at:&nbsp;
   <a href="https://www.linkedin.com/in/alpbalaj"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg"><img src="./assets/links/linkedin-light.svg" alt="LinkedIn" width="86" height="23" align="middle"></picture></a>
-  <a href="https://www.instagram.com/alpbalaj"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/instagram-dark.svg"><img src="./assets/links/instagram-light.svg" alt="Instagram" width="98" height="23" align="middle"></picture></a>
   <a href="https://alpbalaj.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/portfolio-dark.svg"><img src="./assets/links/portfolio-light.svg" alt="Portfolio" width="86" height="23" align="middle"></picture></a>
+  <a href="https://www.instagram.com/alpbalaj"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/instagram-dark.svg"><img src="./assets/links/instagram-light.svg" alt="Instagram" width="98" height="23" align="middle"></picture></a>
 </p>
